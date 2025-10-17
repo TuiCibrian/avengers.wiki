@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-## [Segunda pagina](Home)
+## [Segunda pagina](Segunda pagina)
 
 ## [Dudas](Dudas)
 
