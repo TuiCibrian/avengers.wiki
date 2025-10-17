@@ -1,1 +1,1 @@
-Si tienes dudas escribeme, este es mi contacto
+Si tienes dudas escribeme, [este es mi contacto](Contacto)
